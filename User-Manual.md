@@ -110,4 +110,63 @@ The Home page serves as your main dashboard and entry point to the application.
 ### Backing Up Data
 1. Go to **File > Export**
 2. Select **Full Backup** option
-3. Choose a
+3. Choose a secure location for the backup
+4. Include all data types in the export
+5. Store the backup file safely
+
+## Troubleshooting
+
+### Common Issues
+
+#### Import Fails
+- **Problem**: Import process stops with an error
+- **Solution**: Check file format compatibility and file permissions
+- **Steps**: 
+  1. Verify the file is not corrupted
+  2. Ensure the file format is supported
+  3. Check that the file is not open in another application
+
+#### Export Takes Too Long
+- **Problem**: Export process is very slow
+- **Solution**: Reduce the amount of data being exported
+- **Steps**:
+  1. Use filters to limit the data selection
+  2. Export in smaller batches
+  3. Choose a simpler export format
+
+#### Application Won't Start
+- **Problem**: Application fails to launch
+- **Solution**: Check system requirements and permissions
+- **Steps**:
+  1. Verify .NET runtime is installed
+  2. Run as administrator if needed
+  3. Check antivirus software settings
+
+### Getting Help
+- Check this User Manual for common procedures
+- Review the FAQ section
+- Contact support through the Help menu
+- Visit the project's GitHub repository for updates
+
+### Performance Tips
+- Regularly backup your data
+- Keep the application updated
+- Close unused windows and features
+- Monitor system resources during large operations
+
+## Advanced Features
+
+### Batch Operations
+- Select multiple items using Ctrl+Click
+- Use **Batch Edit** for mass modifications
+- Apply **Batch Export** for multiple file generation
+
+### Automation
+- Set up scheduled exports
+- Configure automatic backups
+- Create custom import templates
+
+### Integration
+- Connect with external databases
+- Use API endpoints for data exchange
+- Set up automated data synchronization
