@@ -9,3 +9,4 @@ This wiki provides documentation, guidelines, and resources for contributors and
 - [[Getting Started]]
 - [[Contributing]]
 - [[FAQ]]
+- [[User Manual]]
